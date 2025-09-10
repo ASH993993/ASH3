@@ -1,0 +1,665 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --main-color: rgb(0, 26, 255) ;
+    --secondray-color: #4c4d4d;
+}
+header {
+    background-image: url(../photo/🔥\ Free\ download\ Kali\ Linux\ Wallpaper\ on\ WallpaperSafari.jpeg);
+    background-size: 100% 100%;
+}
+
+.nav-item .active {
+    color: var(--main-color) !important;
+
+}
+
+.nav-item {
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+
+.nav-item a:hover {
+    color: var(--main-color) !important;
+}
+
+.Home-content h1::after {
+    content: "";
+    animation: said infinite alternate 7s;
+    -webkit-animation: said infinite alternate 7s;
+}
+
+@keyframes said {
+  0% {
+    content: "ASH";
+  }
+  2% {
+    content: "AS";
+  }
+  4% {
+    content: "A";
+  }
+  6% {
+    content: "AH";
+  }
+  8% {
+    content: "AHM";
+  }
+  10% {
+    content: "AHME";
+  }
+  12% {
+    content: "AHMED";
+  }
+  14% {
+    content: "AHMED M";
+  }
+  16% {
+    content: "AHMED MO";
+  }
+  18% {
+    content: "AHMED MOH";
+  }
+  20% {
+    content: "AHMED MOHA";
+  }
+  22% {
+    content: "AHMED MOHAM";
+  }
+  24% {
+    content: "AHMED MOHAME";
+  }
+  26% {
+    content: "AHMED MOHAMED";
+  }
+  28% {
+    content: "AHMED MOHAMED S";
+  }
+  30% {
+    content: "AHMED MOHAMD SH";
+  }
+  32% {
+    content: "AHMED MOHAMED SHU";
+  }
+  34% {
+    content: "AHMED MOHAMED SHUA";
+  }
+
+  36% {
+    content: "AHMED MOHAMED SHUAI";
+  }
+  38% {
+    content: "AHMED MOHAMED SHUAIB";
+  }
+  40% {
+    content: "AHMED MOHAMED SHUAI";
+  }
+  42% {
+    content: "AHMED MOHAMED SHUA";
+  }
+  44% {
+    content: "AHMED MOHAMED SHU";
+  }
+  46% {
+    content: "AHMED MOHAMED SH";
+  }
+  48% {
+    content: "AHMED MOHAMED S";
+  }
+  50% {
+    content: "AHMED MOHAMED ";
+  }
+  52% {
+    content: "AHMED MOHAME";
+  }
+  54% {
+    content: "AHMED MOHAM";
+  }
+  56% {
+    content: "AHMED MOHA";
+  }
+  58% {
+    content: "AHMED MOH";
+  }
+  60% {
+    content: "AHMED MO";
+  }
+  62% {
+    content: "AHMED M";
+  }
+  64% {
+    content: "AHMED ";
+  }
+  66% {
+    content: "AHME";
+  }
+  68% {
+    content: "AHM";
+  }
+  70% {
+    content: "AH";
+  }
+  72% {
+    content: "A";
+  }
+  74% {
+    content: "AS";
+  }
+  76% {
+    content: "ASH";
+  }
+  78% {
+    content: "AS";
+  }
+  80% {
+    content: "A";
+  }
+  82% {
+    content: "AH";
+  }
+  84% {
+    content: "AHM";
+  }
+  86% {
+    content: "AHME";
+  }
+  88% {
+    content: "AHMED";
+  }
+  90% {
+    content: "AHMED S";
+  }
+  92% {
+    content: "AHMED SH";
+  }
+  94% {
+    content: "AHMED SHU";
+  }
+  96% {
+    content: "AHMED SHUA";
+  }
+  98% {
+    content: "AHMED SHUAI";
+  }
+  100% {
+    content: "AHMED SHUAIB";
+  }
+}
+
+.Home-content p:nth-child(3) {
+    font-size: 20px;
+}
+
+.Home-content a {
+    color: var(--main-color);
+    border-color: var(--main-color) !important;
+    font-size: 20px;
+    transition: 0.2 all;
+    -webkit-transition: 0.2 all;
+    -moz-transition: 0.2 all;
+    -ms-transition: 0.2 all;
+    -o-transition: 0.2 all;
+}
+
+.Home-content a:hover {
+    color: #ffffff;
+    background-color: var(--main-color);
+}
+
+.setting-ico {
+    background-color: black;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    z-index: 2000;
+    
+}
+
+.slide-down {
+    bottom: 10px;
+
+}
+
+.about-section-head h2::after {
+    content: "ABOUT ME";
+    font-size: 80px;
+    color: #555;
+    opacity: 0.2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.about-section-head h2::before {
+    content: "";
+    background-color: var(--main-color);
+    width: 80px;
+    height: 4px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+.simone-inf span {
+    color: var(--main-color);
+
+}
+
+.simone-inf p {
+    color: var(--secondray-color);
+    font-size: 20px;
+}
+
+.simone-email li {
+    border-color: #555;
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+
+.simone-email li a {
+    color: var(--main-color);
+
+}
+
+.simone-email span {
+    font-size: 20px;
+    color: var(--secondray-color);
+    font-weight: bold;
+
+}
+
+.simone-email button {
+    background-color: var(--main-color) !important;
+    border-color: transparent !important;
+    font-size: 20px;
+    transition: 0.1s all;
+    -webkit-transition: 0.1s all;
+    -moz-transition: 0.1s all;
+    -ms-transition: 0.1s all;
+    -o-transition: 0.1s all;
+}
+
+.simone-email button:hover {
+    background-color: #000000 !important;
+}
+
+.count span {
+    color: #555;
+    font-size: 25px;
+}
+
+.count p {
+    color: #555;
+    font-size: 18px;
+}
+
+.services-section-head h2::after {
+    content: "SERVICES";
+    font-size: 80px;
+    color: #555;
+    opacity: 0.2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.services-section-head h2::before {
+    content: "";
+    background-color: var(--main-color);
+    width: 80px;
+    height: 4px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+.skill-icon {
+    width: 15%;
+    color: var(--main-color);
+    transition: 1s all;
+    -webkit-transition: 1s all;
+    -moz-transition: 1s all;
+    -ms-transition: 1s all;
+    -o-transition: 1s all;
+}
+
+.skill-icon i {
+    background-color: white;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.skill-icon i:hover{
+  color: rgb(0, 0, 0);
+}
+
+.skill-des p {
+    color: #555;
+    font-size: 18px;
+}
+
+
+
+.resume-section-head h2::after {
+    content: "SUMMAERY";
+    font-size: 80px;
+    color: #555;
+    opacity: 0.2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.resume-section-head h2::before {
+    content: "";
+    background-color: var(--main-color);
+    width: 80px;
+    height: 4px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+.resume-exp p:nth-child(1) {
+    background-color: var(--main-color);
+    width: fit-content;
+    padding: 5px;
+    border-radius: 5px ;
+    -webkit-border-radius: 5px ;
+    -moz-border-radius: 5px ;
+    -ms-border-radius: 5px ;
+    -o-border-radius: 5px ;
+    color: white;
+}
+
+
+.resume-exp p:nth-child(3){
+    font-size: 18px;
+}
+.resume-exp p:nth-child(4){
+    font-size: 18px;
+    color: #555;
+}
+.progress-bar{
+    background-color: var(--main-color) !important;
+}
+
+.skill-rate p span{
+    top: 0;
+    left: 100%;
+    transform: translateX(-100%);
+    -webkit-transform: translateX(-100%);
+    -moz-transform: translateX(-100%);
+    -ms-transform: translateX(-100%);
+    -o-transform: translateX(-100%);
+}
+.resume-body button{
+    width: fit-content !important;
+    transition: 0.2s all;
+    font-size: 18px !important;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+.resume-body button:hover{
+    background-color: #0602fd !important;
+    color: white !important;
+}
+
+.portfolio-section-head h2::after {
+    content: "PORTFOLIO";
+    font-size: 80px;
+    color: #555;
+    opacity: 0.2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.portfolio-section-head h2::before {
+    content: "";
+    background-color: var(--main-color);
+    width: 80px;
+    height: 4px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+.nav-pills .nav-link{
+    color: #555 !important;
+    font-size: 18px !important;
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+.nav-pills .nav-link.active{
+    background-color: unset !important;
+    color: var(--main-color) !important;
+    text-decoration: underline var(--main-color) !important;
+}
+.nav-pills .nav-link:hover{
+    color: var(--main-color) !important;
+}
+.port-image .layer{
+    opacity: 0 !important;
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+.port-image{
+    overflow: hidden;
+}
+.port-image .layer:hover{
+    opacity: 0.75 !important;
+    overflow: hidden !important;
+   
+}
+.port-image:hover img{
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+.port-image:hover img{
+    transform: scale(1.1);
+    -webkit-transform: scale(1.1);
+    -moz-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    -o-transform: scale(1.1);
+}
+
+
+.client-section-head h2::after {
+    content: "TESTIMONIAL";
+    font-size: 80px;
+    color: #555;
+    opacity: 0.2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.client-section-head h2::before {
+    content: "";
+    background-color: var(--main-color);
+    width: 80px;
+    height: 4px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+.carousel-indicators [data-bs-target]{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    background-color: #555 !important;
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+.carousel-indicators [data-bs-target].active{
+    background-color: var(--main-color) !important ;
+
+}
+.carousel-indicators [data-bs-target]:hover{
+    background-color: var(--main-color) !important;
+}
+.client-opnion-txt p {
+font-size: 18px;
+color: #555;
+}
+.clint-opnion-body p{
+font-size: 22px;
+font-weight: 600;
+}
+
+
+.contact-section-head h2::after {
+    content: "CONTACT";
+    font-size: 80px;
+    color: #555;
+    opacity: 0.2;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.contact-section-head h2::before {
+    content: "";
+    background-color: var(--main-color);
+    width: 80px;
+    height: 4px;
+    position: absolute;
+    top: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+.Address p{
+    color: #555;
+    font-size: 18px;
+}
+.Address p i{
+    color: var(--main-color);
+    margin-right: 20px;
+}
+.notes button{
+    border: none !important;
+    font-size: 20px !important;
+    padding: 15px !important;
+    color: white !important;
+    background-color: var(--main-color) !important;
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+.notes button:hover{
+    background-color: #000000 !important;
+}
+.footer p {
+    font-size: 20px;
+    color: #555;
+}
+footer p a  {
+    color: var(--main-color);
+}
+footer p a:hover{
+    color: #054737 !important;
+   
+}
+footer li a{
+    color: #555;
+    font-size: 20px;
+    transition: 0.2s all;
+    -webkit-transition: 0.2s all;
+    -moz-transition: 0.2s all;
+    -ms-transition: 0.2s all;
+    -o-transition: 0.2s all;
+}
+footer li a:hover{
+    color: var(--main-color) !important;
+}
+
+@media screen and (max-width:700px) {
+    .about-section-head h2::after {
+       display: none;
+    }
+    .services-section-head  h2::after {
+        display: none;
+     }
+     .resume-section-head  h2::after {
+        display: none;
+     }
+     .portfolio-section-head  h2::after {
+        display: none;
+     }
+     .client-section-head   h2::after {
+        display: none;
+     }
+    .contact-section-head  h2::after {
+        display: none;
+     }
+}
